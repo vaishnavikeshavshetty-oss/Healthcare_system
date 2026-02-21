@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Calibri, sans-serif;
+}
+
+/* ================= TOP BAR ================= */
+.top{
+    width:100%;
+    background:#2FA5EB;
+    color:white;
+    padding:10px 50px;
+    text-align:right;
+    font-size:14px;
+}
+
+/* ================= HEADER ================= */
+.logo{
+    width:100%;
+    background:white;
+    border-bottom:2px solid #eee;
+}
+
+.header{
+    width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo-text{
+    font-size:40px;
+    font-weight:bold;
+}
+
+.logo-text .city{
+    color:#2FA5EB;
+}
+
+.menu a{
+    text-decoration:none;
+    color:gray;
+    padding:10px 15px;
+    font-weight:bold;
+    font-size:15px;
+}
+
+.menu a:hover{
+    color:#2FA5EB;
+}
+
+/* ================= LARGE BANNER ================= */
+.middle{
+    width:100%;
+    height:600px;                 /* 🔥 Large Image */
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.banner-text h1{
+    color:white;
+    font-size:50px;
+    background:rgba(0,0,0,0.6);
+    padding:20px 40px;
+    border-radius:5px;
+}
+
+/* ================= CONTENT SECTION ================= */
+.bottom{
+    padding:50px 0;
+}
+
+.content{
+    width:1200px;
+    margin:auto;
+}
+
+.content h2{
+    color:#2FA5EB;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.content ul{
+    font-size:18px;
+    color:#444;
+    line-height:30px;
+    padding-left:20px;
+}
+
+/* ================= APPOINTMENT SECTION ================= */
+.bottom_up{
+    background:#f4f4f4;
+    padding:50px 0;
+}
+
+.bottom_up h2{
+    color:#2FA5EB;
+    margin-bottom:20px;
+}
+
+input, select{
+    padding:10px;
+    width:250px;
+    margin:8px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+textarea{
+    width:530px;
+    padding:10px;
+    margin:8px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+button{
+    width:530px;
+    padding:12px;
+    background:#2FA5EB;
+    color:white;
+    border:none;
+    font-size:16px;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b8acb;
+}
+
+/* ================= FOOTER ================= */
+.nav_down{
+    width:100%;
+    background:#2FA5EB;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
